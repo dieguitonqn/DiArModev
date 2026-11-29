@@ -88,7 +88,7 @@ function AboutMe() {
         transition={{ duration: 0.8, delay: 0.4 }}
       >Asi nació....</motion.p>
       <Image
-        src='/diarmodev_logo5.png'
+        src='/brand/vertical-gradient-fondo-oscuro.svg'
         alt='Diarmo dev logo'
         width={300}
         height={300}

@@ -1,6 +1,7 @@
 
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+// @ts-ignore: Next.js declara los imports de hojas de estilo globales.
 import "./globals.css";
 import Navbar from "./componets/navbar";
 

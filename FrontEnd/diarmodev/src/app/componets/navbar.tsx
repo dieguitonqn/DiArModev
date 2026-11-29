@@ -16,16 +16,15 @@ const Navbar = () => {
             <div className="max-w-7xl mx-auto px-4">
                 <div className="flex justify-between items-center">
                     <div className="flex flex-shrink-0 items-center">
-                        <Image
+                        
+                        <Link href={"/"}>
+                            <Image
                             className='mx-4'
-                            src="/diarmodevlogotrans.png"
-                            alt='Diarmo dev logo'
-                            width={50}
-                            height={50}
+                            src="/brand/vertical-gradient-fondo-oscuro.svg"
+                            alt='diarmodev Logo'
+                            width={90}
+                            height={80}
                         />
-                        <Link href={"/"}
-                            className="text-white font-bold text-xl">
-                            DiArMo dev
                         </Link>
                     </div>
                     <div className="hidden md:block">
